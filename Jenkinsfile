@@ -2,7 +2,7 @@ pipeline {
     agent any
     
     environment {
-        DOCKER_HUB_REPO = 'sarohaanamika/blue-green-app'
+        DOCKER_HUB_REPO = '6403246/blue-green-app'
         DOCKER_CREDENTIALS = 'dockerhub-credentials'
         DEPLOYMENT_VERSION = "${params.DEPLOYMENT_COLOR}"
     }
