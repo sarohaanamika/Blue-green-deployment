@@ -19,18 +19,18 @@ pipeline {
             }
         }
         
-        stage('Setup Infrastructure') {
-            steps {
-                script {
-                    dir('terraform') {
-                        sh '''
-                            terraform init
-                            terraform apply -auto-approve
-                        '''
-                    }
-                }
-            }
-        }
+        // stage('Setup Infrastructure') {
+        //     steps {
+        //         script {
+        //             dir('terraform') {
+        //                 sh '''
+        //                     terraform init
+        //                     terraform apply -auto-approve
+        //                 '''
+        //             }
+        //         }
+        //     }
+        // }
         
         stage('Build and Push Docker Image') {
             steps {
